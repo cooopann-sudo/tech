@@ -1,0 +1,21 @@
+# android/local.properties 로 복사해서 값을 채운다. (Git 에 커밋하지 않음)
+sdk.dir=/path/to/Android/sdk
+
+# NAVER Cloud Platform > Maps > Application 의 Client ID (NCP Key ID)
+# 비어 있으면 앱이 '설정 필요' 안내를 표시한다.
+NAVER_MAP_CLIENT_ID=
+
+# 개인정보 처리방침·위치정보 이용약관·계정 삭제 요청 페이지 URL (Firebase Hosting 배포 후 입력)
+PRIVACY_POLICY_URL=https://YOUR_PROJECT.web.app/privacy.html
+LOCATION_TERMS_URL=https://YOUR_PROJECT.web.app/location-terms.html
+ACCOUNT_DELETION_URL=https://YOUR_PROJECT.web.app/delete-account.html
+
+# 로컬 Firebase 에뮬레이터 연결 (개발용). 에뮬레이터 기기에서 PC 는 10.0.2.2
+USE_FIREBASE_EMULATOR=false
+FIREBASE_EMULATOR_HOST=10.0.2.2
+
+# 릴리스 서명 (AAB 제출용). keystore 파일은 저장소 밖에 둔다.
+RELEASE_STORE_FILE=
+RELEASE_STORE_PASSWORD=
+RELEASE_KEY_ALIAS=
+RELEASE_KEY_PASSWORD=

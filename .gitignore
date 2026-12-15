@@ -1,0 +1,25 @@
+# Firebase
+.firebaserc
+.firebase/
+*-debug.log
+# 비밀값·키 — 절대 커밋 금지
+**/google-services.json
+**/service-account*.json
+**/*.keystore
+**/*.jks
+**/keystore.properties
+**/local.properties
+**/.env
+**/.env.local
+**/.secret.local
+web/config.js
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/.idea/
+android/.kotlin/
+*.iml
+# Node
+node_modules/
+functions/lib/
